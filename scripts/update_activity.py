@@ -187,7 +187,6 @@ def render_svg(data: dict, mode: str) -> str:
   {m_svg}
   {''.join(rects)}
 
-  <text x="282" y="155" font-family="{FONT_MONO}" font-size="10" fill="{t['muted']}">Self-hosted SVG · Auto-updated daily via GitHub Actions</text>
 </svg>
 """
 
