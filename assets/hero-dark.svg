@@ -1,0 +1,74 @@
+<svg width="860" height="212" viewBox="0 0 860 212" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="heroGlowA-dark" cx="88%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#f5c98a" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#f5c98a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="heroGlowB-dark" cx="85%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#f5c98a" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#f5c98a" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clipA-dark"><rect x="1" y="1" width="536" height="210" rx="14"/></clipPath>
+    <clipPath id="clipB-dark"><rect x="551" y="1" width="308" height="210" rx="14"/></clipPath>
+  </defs>
+
+  <!-- Left Card: Identity -->
+  <g clip-path="url(#clipA-dark)">
+    <rect x="1" y="1" width="536" height="210" rx="14" fill="#161b22"/>
+    <rect x="1" y="1" width="536" height="210" rx="14" fill="url(#heroGlowA-dark)"/>
+  </g>
+  <rect x="1" y="1" width="536" height="210" rx="14" stroke="#f5c98a" stroke-opacity="0.42" stroke-width="1.2"/>
+
+  <!-- Top pill -->
+  <rect x="22" y="20" width="90" height="22" rx="11" fill="#2a2216" stroke="#f5c98a" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="67" y="34.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#f5c98a">PORT // 39</text>
+
+  <!-- Amber pixel sparkle motif -->
+  <rect x="492" y="22" width="8" height="8" rx="1.5" fill="#f5c98a"/>
+  <rect x="482" y="32" width="8" height="8" rx="1.5" fill="#e8a463" opacity="0.75"/>
+  <rect x="492" y="32" width="8" height="8" rx="1.5" fill="#f8e4c1"/>
+  <rect x="502" y="32" width="8" height="8" rx="1.5" fill="#e8a463" opacity="0.75"/>
+  <rect x="492" y="42" width="8" height="8" rx="1.5" fill="#f5c98a"/>
+  <rect x="513" y="20" width="5.5" height="5.5" rx="1" fill="#f5c98a" opacity="0.55"/>
+  <rect x="472" y="46" width="5.5" height="5.5" rx="1" fill="#e8a463" opacity="0.45"/>
+
+  <!-- Name & Bio -->
+  <text x="22" y="84" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" fill="#f0f6fc">Miraa Yuibata<tspan dx="12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#f5c98a">@p0rt39</tspan></text>
+  <text x="22" y="110" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" fill="#8b949e">Co-Founder of ErsteL1nk · Independent Developer</text>
+
+  <!-- Slogan Box -->
+  <rect x="22" y="130" width="494" height="58" rx="10" fill="#1c1914" stroke="#f5c98a" stroke-opacity="0.4" stroke-dasharray="4 3" stroke-width="1"/>
+  <text x="40" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="600" fill="#f0f6fc"><tspan fill="#f5c98a">✦</tspan>  namuNa Was·Da MEif Iz'u Nii.</text>
+
+  <!-- Right Card: Signal & Status -->
+  <g clip-path="url(#clipB-dark)">
+    <rect x="551" y="1" width="308" height="210" rx="14" fill="#161b22"/>
+    <rect x="551" y="1" width="308" height="210" rx="14" fill="url(#heroGlowB-dark)"/>
+  </g>
+  <rect x="551" y="1" width="308" height="210" rx="14" stroke="#30363d" stroke-width="1.2"/>
+
+  <text x="572" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#8b949e">SIGNAL // STATUS</text>
+  <circle cx="836" cy="30" r="4" fill="#3fb950"/>
+
+  <text x="572" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">ruok?</text>
+  <text x="634" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#3fb950">200 OK</text>
+  <text x="572" y="91" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">loc</text>
+  <text x="634" y="91" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#f0f6fc">Wuhan, CN (UTC+8)</text>
+  <text x="572" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8b949e">web</text>
+  <text x="634" y="116" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#f5c98a">L1nk.cn ↗</text>
+
+  <line x1="572" y1="135" x2="838" y2="135" stroke="#262c34" stroke-width="1"/>
+  <text x="572" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#8b949e">FOCUS MODULES</text>
+
+  <rect x="572" y="167" width="60" height="24" rx="6" fill="#2a2216" stroke="#f5c98a" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="602" y="182.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#f0f6fc">BotOps</text>
+
+  <rect x="640" y="167" width="60" height="24" rx="6" fill="#2a2216" stroke="#e8a463" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="670" y="182.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" text-anchor="middle" fill="#f0f6fc">Oracle</text>
+
+  <rect x="708" y="167" width="50" height="24" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="733" y="182.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" text-anchor="middle" fill="#c9d1d9">NLP</text>
+
+  <rect x="766" y="167" width="60" height="24" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="796" y="182.5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" text-anchor="middle" fill="#c9d1d9">WebUI</text>
+</svg>

@@ -1,0 +1,39 @@
+name: Update Activity Bento SVG
+
+on:
+  schedule:
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate activity SVGs
+        env:
+          GH_USERNAME: p0rt39
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/update_activity.py
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet assets/activity-dark.svg assets/activity-light.svg; then
+            echo "No changes to activity SVGs."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity-dark.svg assets/activity-light.svg
+          git commit -m "chore: update activity heatmap SVG"
+          git push

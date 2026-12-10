@@ -1,0 +1,27 @@
+<svg width="424" height="176" viewBox="0 0 424 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="cardGlow-katakanas-light" cx="92%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#f8c898" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f8c898" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-katakanas-light"><rect x="1" y="1" width="422" height="174" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-katakanas-light)">
+    <rect x="1" y="1" width="422" height="174" rx="14" fill="#ffffff"/>
+    <rect x="1" y="1" width="422" height="174" rx="14" fill="url(#cardGlow-katakanas-light)"/>
+  </g>
+  <rect x="1" y="1" width="422" height="174" rx="14" stroke="#d0d7de" stroke-width="1.2"/>
+
+  <text x="22" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#a85d12">03 // KATAKANA TRANSCODER</text>
+  <rect x="338" y="16" width="64" height="20" rx="10" fill="#fef3df" stroke="#a85d12" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="370" y="29.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#a85d12">Nonebot</text>
+
+  <text x="22" y="61" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18.5" font-weight="700" fill="#1f2328">Just Enough Katakanas ↗</text>
+  <text x="22" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#c97a2b">p0rt39/nonebot-plugin-just-enough-katakanas</text>
+
+  <text x="22" y="104" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#424a53">Fast English → カタカナ converter via e2k + g2p-en.</text>
+  <text x="22" y="123" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#656d76">词典查词 + 音素转写，将英文快捷转换为日文片假名</text>
+
+  <rect x="22" y="136" width="58" height="23" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-opacity="1" stroke-width="1"/><text x="51.0" y="151" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" text-anchor="middle" fill="#424a53">Python</text><rect x="88" y="136" width="40" height="23" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-opacity="1" stroke-width="1"/><text x="108.0" y="151" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" text-anchor="middle" fill="#424a53">e2k</text><rect x="136" y="136" width="58" height="23" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-opacity="1" stroke-width="1"/><text x="165.0" y="151" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" text-anchor="middle" fill="#424a53">g2p-en</text><rect x="202" y="136" width="70" height="23" rx="6" fill="#fef3df" stroke="#a85d12" stroke-opacity="0.55" stroke-width="1"/><text x="237.0" y="151" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" text-anchor="middle" fill="#a85d12">カタカナ</text>
+</svg>
