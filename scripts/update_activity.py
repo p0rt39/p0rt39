@@ -109,7 +109,6 @@ def render_svg(data: dict, mode: str) -> str:
     visible = cal["totalContributions"]
     restricted = data.get("restrictedContributionsCount", 0)
     total = visible + restricted
-    breakdown = f"{visible} public + {restricted} private" if restricted else "no private contributions"
     commits = data["totalCommitContributions"]
     prs = data["totalPullRequestContributions"]
     issues = data["totalIssueContributions"]
@@ -169,24 +168,23 @@ def render_svg(data: dict, mode: str) -> str:
 
   <!-- Left stats panel -->
   <text x="22" y="29" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{t['gold']}">05 // ACTIVITY (12M)</text>
-  <text x="22" y="64" font-family="{FONT_SANS}" font-size="32" font-weight="700" fill="{t['fg']}">{total}<tspan dx="8" font-family="{FONT_SANS}" font-size="12" font-weight="400" fill="{t['muted']}">contributions</tspan></text>
-  <text x="22" y="83" font-family="{FONT_MONO}" font-size="10" fill="{t['muted']}">{breakdown}</text>
+  <text x="22" y="72" font-family="{FONT_SANS}" font-size="32" font-weight="700" fill="{t['fg']}">{total}<tspan dx="8" font-family="{FONT_SANS}" font-size="12" font-weight="400" fill="{t['muted']}">contributions</tspan></text>
 
   <!-- 2x2 mini metrics -->
-  <text x="22" y="108" font-family="{FONT_MONO}" font-size="11" fill="{t['muted']}">Commits</text>
-  <text x="86" y="108" font-family="{FONT_MONO}" font-size="12" font-weight="700" fill="{t['gold']}">{commits}</text>
-  <text x="144" y="108" font-family="{FONT_MONO}" font-size="11" fill="{t['muted']}">PRs</text>
-  <text x="184" y="108" font-family="{FONT_MONO}" font-size="12" font-weight="700" fill="{t['fg']}">{prs}</text>
+  <text x="22" y="106" font-family="{FONT_MONO}" font-size="11" fill="{t['muted']}">Commits</text>
+  <text x="86" y="106" font-family="{FONT_MONO}" font-size="12" font-weight="700" fill="{t['gold']}">{commits}</text>
+  <text x="144" y="106" font-family="{FONT_MONO}" font-size="11" fill="{t['muted']}">PRs</text>
+  <text x="184" y="106" font-family="{FONT_MONO}" font-size="12" font-weight="700" fill="{t['fg']}">{prs}</text>
 
   <text x="22" y="130" font-family="{FONT_MONO}" font-size="11" fill="{t['muted']}">Issues</text>
   <text x="86" y="130" font-family="{FONT_MONO}" font-size="12" font-weight="700" fill="{t['fg']}">{issues}</text>
   <text x="144" y="130" font-family="{FONT_MONO}" font-size="11" fill="{t['muted']}">Repos</text>
   <text x="184" y="130" font-family="{FONT_MONO}" font-size="12" font-weight="700" fill="{t['fg']}">{repos}</text>
 
-  <text x="22" y="153" font-family="{FONT_MONO}" font-size="10" fill="{t['muted']}">Peak: <tspan fill="{t['amber']}">{peak['contributionCount']}</tspan> ({peak['date']})</text>
+  <text x="22" y="155" font-family="{FONT_MONO}" font-size="10" fill="{t['muted']}">Peak: <tspan fill="{t['amber']}">{peak['contributionCount']}</tspan> ({peak['date']})</text>
 
   <!-- Vertical divider -->
-  <line x1="262" y1="20" x2="262" y2="155" stroke="{t['divider']}" stroke-width="1"/>
+  <line x1="262" y1="20" x2="262" y2="152" stroke="{t['divider']}" stroke-width="1"/>
 
   <!-- Right 52-week heatmap -->
   <text x="282" y="29" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{t['muted']}">52-WEEK CONTRIBUTION HEATMAP</text>

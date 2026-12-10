@@ -15,24 +15,23 @@
 
   <!-- Left stats panel -->
   <text x="22" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#a85d12">05 // ACTIVITY (12M)</text>
-  <text x="22" y="64" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="700" fill="#1f2328">420<tspan dx="8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#656d76">contributions</tspan></text>
-  <text x="22" y="83" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#656d76">366 public + 54 private</text>
+  <text x="22" y="72" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="32" font-weight="700" fill="#1f2328">420<tspan dx="8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="400" fill="#656d76">contributions</tspan></text>
 
   <!-- 2x2 mini metrics -->
-  <text x="22" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#656d76">Commits</text>
-  <text x="86" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#a85d12">273</text>
-  <text x="144" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#656d76">PRs</text>
-  <text x="184" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#1f2328">25</text>
+  <text x="22" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#656d76">Commits</text>
+  <text x="86" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#a85d12">273</text>
+  <text x="144" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#656d76">PRs</text>
+  <text x="184" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#1f2328">25</text>
 
   <text x="22" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#656d76">Issues</text>
   <text x="86" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#1f2328">6</text>
   <text x="144" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#656d76">Repos</text>
   <text x="184" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#1f2328">8</text>
 
-  <text x="22" y="153" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#656d76">Peak: <tspan fill="#c97a2b">74</tspan> (2026-07-06)</text>
+  <text x="22" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#656d76">Peak: <tspan fill="#c97a2b">74</tspan> (2026-07-06)</text>
 
   <!-- Vertical divider -->
-  <line x1="262" y1="20" x2="262" y2="155" stroke="#e5e9ee" stroke-width="1"/>
+  <line x1="262" y1="20" x2="262" y2="152" stroke="#e5e9ee" stroke-width="1"/>
 
   <!-- Right 52-week heatmap -->
   <text x="282" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#656d76">52-WEEK CONTRIBUTION HEATMAP</text>
